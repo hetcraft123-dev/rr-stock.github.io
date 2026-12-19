@@ -419,7 +419,7 @@ function renderProducts() {
   const q = document.getElementById('searchInput').value.toLowerCase();
   let list = products;
   if (q) list = list.filter(p => p.nombre.toLowerCase().includes(q));
-  if (filter==='ok') list = list.filter(p => getStatus(p)==='ok');
+  if (filter==='ok') list = list.filter(p => (p.stock||0) > 0);
   if (filter==='low') list = list.filter(p => getStatus(p)==='low');
   if (filter==='out') list = list.filter(p => getStatus(p)==='out');
   const g = document.getElementById('productGrid');
