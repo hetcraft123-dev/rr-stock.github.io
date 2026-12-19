@@ -444,11 +444,11 @@ function renderProducts() {
           <div class="p-price">S/${getPrecio(p).toLocaleString('es-PE')}</div>
           <div style="text-align:right">
             <div class="p-stock-label">${p.fabDemanda?'Se fabrica':'Stock'}</div>
-            ${hidden
-              ? '<div class="p-stock-num" style="color:var(--t3)">• • •</div>'
-              : `<div class="p-stock-num ${nc}">${p.fabDemanda?'A pedido':p.stock||0}</div>
-                 ${!p.fabDemanda && (p.stock||0) > 0 ? `<div style="font-size:10px;color:#fff;font-weight:700;margin-top:1px">${Math.floor((p.stock||0)/getUndPorCaja(p.nombre))} cajas + ${(p.stock||0)%getUndPorCaja(p.nombre)}</div>` : ''}`
-            }
+           ${hidden
+  ? '<div class="p-stock-num" style="color:var(--t3)">• • •</div>'
+  : `<div class="p-stock-num ${nc}">${p.fabDemanda?'A pedido':p.stock||0}</div>
+     ${!p.fabDemanda && (p.stock||0) > 0 ? `<div style="font-size:10px;color:#fff;font-weight:700;margin-top:1px">(${Math.floor((p.stock||0)/getUndPorCaja(p.nombre))} cajas + ${(p.stock||0)%getUndPorCaja(p.nombre)})</div>` : ''}`
+}
           </div>
         </div>
         ${hidden ? '' : `<div class="p-bar"><div class="p-bar-fill ${brc}" style="width:${bw}%"></div></div>`}
