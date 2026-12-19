@@ -542,18 +542,16 @@ async function execAdjust() {
 // ═══ ACTUALIZACIÓN MASIVA (recuento físico) ═══
 async function recuentoFisico() {
   const updates = {
-    'WP-15509 CARAMELO': 112,
-    'WP-15509 BLANCO MATRIX': 70,
-    'WP-15509 HAYA': 210,
-    'WP-17020 CARAMELO': 304,
-    'WP-17020 BLANCO MATRIX': 230,
-    'WP-17020 ROVERE': 112,
-    'WP-16015 CARAMELO': 87,
-    'WP-16015 NEGRO MADERADO': 96,
-    'WP-16015 HAYA': 118,
-    'WP-16015 ROVERE': 32,
-    'WP-20515 CARAMELO': 0,
-    'WP-20515 ROVERE': 0,
+    'WP-16015 HAYA': 64,
+    'WP-17020 BLANCO MATRIX': 224,
+    'WP-15509 BLANCO MATRIX': 65,
+    'WP-15509 HAYA': 143,
+    'WP-17020 CARAMELO': 200,
+    'WP-16015 NEGRO MADERADO': 24,
+    'WP-17020 ROVERE': 16,
+    'WP-15509 ROVERE': 9,
+    'WP-15509 CARAMELO': 91,
+    'WP-16015 ROVERE': 6,
   };
 
   if (!confirm('¿Aplicar recuento físico? Se actualizarán ' + Object.keys(updates).length + ' productos en Google Sheets.')) return;
